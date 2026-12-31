@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعدادات الصفحة وربط ملف التنسيق -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f3e9">
+    <title>رَشفة | قهوة وشاي على مزاجك</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- نهاية إعدادات الصفحة -->
+</head>
+
+<body>
+    <!-- رأس الصفحة وشعار رَشفة -->
+    <header class="site-header" id="home">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="رَشفة، الصفحة الرئيسية">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path
+                            d="M9 18h19v5a9.5 9.5 0 0 1-19 0v-5Zm19 1h2a4 4 0 0 1 0 8h-3M6 32h25M15 14c-3-3 3-4 0-8m7 8c-3-3 3-4 0-8"
+                            stroke="currentColor"
+                            stroke-width="2.3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+                </span>
+                <span class="brand-name">
+                    رَشفة
+                    <small lang="en" dir="ltr">RASHFA</small>
+                </span>
+            </a>
+
+            <!-- روابط التنقل على الشاشات الكبيرة -->
+            <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+                <a href="#home"><span>الرئيسية</span></a>
+                <a href="#menu"><span>قائمة المشروبات</span></a>
+                <a href="#about"><span>عن رَشفة</span></a>
+            </nav>
+            <!-- نهاية روابط الشاشات الكبيرة -->
+
+            <!-- قائمة التنقل على الهاتف -->
+            <details class="mobile-nav">
+                <summary aria-label="فتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
+                <nav aria-label="قائمة الهاتف">
+                    <a href="#home"><span>الرئيسية</span></a>
+                    <a href="#menu"><span>قائمة المشروبات</span></a>
+                    <a href="#about"><span>عن رَشفة</span></a>
+                </nav>
+            </details>
+            <!-- نهاية قائمة الهاتف -->
+        </div>
+    </header>
+    <!-- نهاية رأس الصفحة -->
+
+    <main>
+        <!-- مقدمة الصفحة وصورة القهوة -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        أهلاً بيك في رَشفة
+                    </p>
+                    <h1 id="hero-title">قهوة تروق<br> <span>يومك.</span></h1>
+                    <p class="hero-description">
+                        من أول رائحة البن لآخر رشفة، اختار مشروبك المفضل من قهوتنا وشايّنا واستمتع بلحظة على مزاجك.
+                    </p>
+                    <a class="primary-button" href="#menu">
+                        اكتشف المشروبات <span aria-hidden="true">←</span>
+                    </a>
+                </div>
+
+                <!-- الصورة والعناصر الزخرفية -->
+                <div class="hero-art" aria-hidden="true">
+                    <div class="hero-halo"></div>
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <img src="img/coffee-home.png" alt="">
+                    <span class="art-caption" lang="en" dir="ltr">FRESHLY BREWED</span>
+                </div>
+                <!-- نهاية عناصر الصورة -->
+            </div>
+        </section>
+        <!-- نهاية المقدمة -->
+
+        <!-- قائمة المشروبات وتصنيفاتها -->
+        <section class="menu-section container" id="menu" aria-labelledby="menu-title">
+            <p class="section-kicker"><span></span> من عندنا ليك</p>
+            <h2 id="menu-title">قائمة المشروبات</h2>
+            <p class="section-description">تعرّف على تشكيلتنا من القهوة والشاي والمشروبات الباردة.</p>
+
+            <!-- اختيارات التصفية باستخدام CSS -->
+            <input class="visually-hidden filter-input" type="radio" name="filter" id="filter-all" checked>
+            <input class="visually-hidden filter-input" type="radio" name="filter" id="filter-coffee">
+            <input class="visually-hidden filter-input" type="radio" name="filter" id="filter-tea">
+            <input class="visually-hidden filter-input" type="radio" name="filter" id="filter-cold">
+
+            <div class="filters" role="group" aria-label="تصفية المشروبات">
+                <label for="filter-all">الكل</label>
+                <label for="filter-coffee">قهوة</label>
+                <label for="filter-tea">شاي</label>
+                <label for="filter-cold">مشروبات باردة</label>
+            </div>
+            <!-- نهاية اختيارات التصفية -->
+
+            <!-- كروت المشروبات -->
+            <div class="product-grid">
+                <article class="product coffee">
+                    <div class="product-picture">
+                        <span class="product-tag">اختيار رَشفة</span>
+                        <img src="img/menu-4.png" alt="ركوة قهوة تركي" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">قهوة ساخنة</p>
+                        <h3>قهوة تركي</h3>
+                        <p class="product-description">بن محوج بطعم غني ورائحة مميزة.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>٦٥ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت القهوة التركي -->
+
+                <article class="product coffee">
+                    <div class="product-picture">
+                        <img src="img/menu-5.png" alt="فنجان قهوة إسبريسو" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">قهوة ساخنة</p>
+                        <h3>إسبريسو</h3>
+                        <p class="product-description">جرعة مركزة لعشاق القهوة القوية.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>٧٥ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت الإسبريسو -->
+
+                <article class="product cold">
+                    <div class="product-picture">
+                        <span class="product-tag">مميز</span>
+                        <img src="img/menu-2.png" alt="لاتيه كراميل بالكريمة" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">مشروبات باردة</p>
+                        <h3>لاتيه كراميل</h3>
+                        <p class="product-description">إسبريسو وحليب وكراميل بطعم كريمي.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>١٣٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت اللاتيه -->
+
+                <article class="product coffee">
+                    <div class="product-picture">
+                        <img src="img/menu-8.png" alt="كوب كابتشينو برغوة الحليب" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">قهوة ساخنة</p>
+                        <h3>كابتشينو</h3>
+                        <p class="product-description">قهوة مع رغوة حليب ناعمة.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>١١٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت الكابتشينو -->
+
+                <article class="product tea">
+                    <div class="product-picture">
+                        <img src="img/menu-1.png" alt="كوب شاي على طبق" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">شاي ساخن</p>
+                        <h3>شاي أسود</h3>
+                        <p class="product-description">شاي كلاسيكي بنكهة دافئة ومتوازنة.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>٥٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت الشاي الأسود -->
+
+                <article class="product tea">
+                    <div class="product-picture">
+                        <img src="img/menu-3.png" alt="كوب مشروب ساخن للسفري" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">شاي ساخن</p>
+                        <h3>شاي باللبن</h3>
+                        <p class="product-description">شاي بالحليب لمذاق ناعم ولذيذ.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>٧٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت الشاي باللبن -->
+
+                <article class="product cold">
+                    <div class="product-picture">
+                        <img src="img/menu-7.png" alt="مشروب لاتيه بارد بالكريمة" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">مشروبات باردة</p>
+                        <h3>فرابيه</h3>
+                        <p class="product-description">قهوة مثلجة مخفوقة مع كريمة خفيفة.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>١٤٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت الفرابيه -->
+
+                <article class="product coffee">
+                    <div class="product-picture">
+                        <img src="img/menu-6.png" alt="فنجان قهوة سادة" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-type">قهوة ساخنة</p>
+                        <h3>قهوة سادة</h3>
+                        <p class="product-description">قهوة على مهل بطعم البن الصافي.</p>
+                        <div class="product-bottom">
+                            <span>السعر</span>
+                            <strong>٨٠ <small>ج.م</small></strong>
+                        </div>
+                    </div>
+                </article>
+                <!-- نهاية كارت القهوة السادة -->
+            </div>
+            <!-- نهاية كروت المشروبات -->
+        </section>
+        <!-- نهاية قائمة المشروبات -->
+
+        <!-- نبذة عن رَشفة -->
+        <section class="about-section" id="about" aria-labelledby="about-title">
+            <div class="container about-inner">
+                <div class="about-image">
+                    <img src="img/about-img.png" alt="فنجان قهوة وحبوب بن" loading="lazy">
+                </div>
+                <div>
+                    <p class="section-kicker"><span></span> حكايتنا</p>
+                    <h2 id="about-title">أهلاً بيك في رَشفة</h2>
+                    <p>
+                        بنحب القهوة وتفاصيلها الصغيرة، ومن هنا بدأت حكاية رَشفة.
+                        بنقدم قهوة وشاي ومشروبات باردة، عشان تلاقي فنجانك المفضل في أي وقت من اليوم.
+                    </p>
+                    <a class="text-link" href="#menu">
+                        شوف المشروبات <span aria-hidden="true">←</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- نهاية نبذة رَشفة -->
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <strong>رَشفة <span lang="en">RASHFA</span></strong>
+            <a href="#home">العودة للأعلى ↑</a>
+        </div>
+    </footer>
+    <!-- نهاية التذييل -->
+</body>
+</html>
